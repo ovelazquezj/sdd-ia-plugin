@@ -28,7 +28,7 @@ RE_ID = re.compile(r"\b(T-\d{2}|FR-\d{2}-\d{3}|NFR-\d{3}|BR-\d{3}|CR-\d{3}|PA-[A
                    r"|SRS-\d{2}|SDD-\d{2}|VISION-\d{2})\b")
 # Orden de preferencia del archivo de instrucciones del agente (CR-003 PA-C12).
 INSTRUCCIONES = ["AGENTS.md", ".github/copilot-instructions.md", "CLAUDE.md", "GEMINI.md"]
-EXCLUIR = {".git", "docs", "plantillas", "node_modules", "rescate", "build", "dist", ".venv", "venv", "__pycache__",
+EXCLUIR = {".git", "docs", "plantillas", "node_modules", "rescate", "auditoria", "build", "dist", ".venv", "venv", "__pycache__",
            ".pio", "managed_components", "target", ".idea", ".vscode"}
 EXT_POR_OMISION = (".js", ".mjs", ".ts", ".tsx", ".jsx", ".html", ".py", ".c", ".h", ".cpp", ".hpp", ".cc", ".ino",
                    ".go", ".rs", ".java", ".kt", ".cs", ".rb", ".php", ".swift", ".lua", ".sh", ".tf", ".sql")
@@ -46,7 +46,7 @@ def es_prueba(p):
 def codigo_del_proyecto(raiz, ext=EXT_POR_OMISION):
     """Todos los archivos de código del proyecto, sin pruebas ni carpetas de documentos o de compilación."""
     archivos = sorted(p for p in raiz.rglob("*")
-                      if p.is_file() and p.suffix.lower() in ext and not es_prueba(p)
+                      if p.is_file() and p.suffix.lower() in ext and not es_prueba(p) and p.name != "verificar_trazabilidad.py"
                       and not set(p.relative_to(raiz).parts[:-1]) & EXCLUIR)
     return "\n".join(leer(p) for p in archivos), [p.relative_to(raiz).as_posix() for p in archivos]
 
@@ -235,7 +235,7 @@ def auditar(raiz: Path, ext=EXT_POR_OMISION, entrada=None):
 
 
 def reporte(r):
-    o = [f"# Reporte de trazabilidad — `{r['raiz'].name}`", ""]
+    o = [f"# Reporte de trazabilidad — `{r['raiz'].resolve().name}`", ""]
     o.append("## 1. Documentos")
     o.append("| Documento | Presente |\n|---|---|")
     o += [f"| {k} | {'sí' if v else '**NO**'} |" for k, v in r["presentes"].items()]
