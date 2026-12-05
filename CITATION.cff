@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Si usas o adaptas este plugin, cítalo así. / If you use or adapt this plugin, please cite it as below."
+title: "sdd-ia: Spec-Driven Development con agentes de IA, plugin para Claude Code"
+abstract: >-
+  Plugin para Claude Code que empaqueta el estándar STD-00 del Taller SDD con IA: 8 fases y 7 documentos, IDs trazables,
+  plantillas, Change Requests, bitácora, protocolo de relevo, un hook que protege los documentos aprobados y un script de
+  auditoría de trazabilidad para cualquier lenguaje.
+authors:
+  - family-names: "Velazquez Juarez"
+    given-names: "Omar Francisco"
+    orcid: "https://orcid.org/0009-0000-0741-7237"
+repository-code: "https://github.com/ovelazquezj/sdd-ia-plugin"
+date-released: 2026-12-05
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+references:
+  - type: software
+    title: "Spec-Driven Development (SDD) con IA / AI Spec-Driven Development Workshop"
+    authors:
+      - family-names: "Velazquez Juarez"
+        given-names: "Omar Francisco"
+    repository-code: "https://github.com/ovelazquezj/spec-driven-development-ai-workshop"
+keywords:
+  - spec-driven development
+  - Claude Code
+  - plugin
+  - requirements engineering
+  - traceability
+  - change request

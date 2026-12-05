@@ -1,0 +1,13 @@
+{
+  "name": "sdd-ia",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development con agentes de IA (estándar STD-00): 8 fases, 7 documentos, IDs trazables, Change Requests, bitácora y auditoría de trazabilidad.",
+  "author": {
+    "name": "Omar Francisco Velazquez Juarez",
+    "url": "https://github.com/ovelazquezj"
+  },
+  "homepage": "https://github.com/ovelazquezj/sdd-ia-plugin",
+  "repository": "https://github.com/ovelazquezj/sdd-ia-plugin",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": ["sdd", "spec-driven-development", "requisitos", "trazabilidad", "change-request", "bitacora", "espanol"]
+}

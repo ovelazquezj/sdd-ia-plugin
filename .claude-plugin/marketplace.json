@@ -1,0 +1,19 @@
+{
+  "name": "sdd-ia",
+  "owner": {
+    "name": "Omar Francisco Velazquez Juarez",
+    "url": "https://github.com/ovelazquezj"
+  },
+  "metadata": {
+    "description": "Plugin sdd-ia: el método del Taller SDD con IA para cualquier proyecto."
+  },
+  "plugins": [
+    {
+      "name": "sdd-ia",
+      "source": "./",
+      "description": "Spec-Driven Development con agentes de IA (STD-00): fases, plantillas, CR, bitácora y auditoría de trazabilidad.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}
