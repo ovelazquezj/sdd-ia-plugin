@@ -12,7 +12,7 @@
       "name": "sdd-ia",
       "source": "./",
       "description": "Spec-Driven Development con agentes de IA (STD-00): fases, plantillas, CR, bitácora y auditoría de trazabilidad.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "category": "development"
     }
   ]
