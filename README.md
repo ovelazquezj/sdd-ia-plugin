@@ -15,7 +15,7 @@ Dentro de Claude Code:
 /plugin marketplace add ovelazquezj/sdd-ia-plugin
 /plugin install sdd-ia@sdd-ia
 ```
-Requisitos: Python 3 (para el hook y el script de auditoría) y Git.
+Requisitos: Git, bash (en Windows lo trae Git for Windows) y Python 3 para el hook y el script de auditoría. Si no hay Python, el hook se omite sin errores.
 
 ## Comandos
 | Comando | Fase | Qué hace |

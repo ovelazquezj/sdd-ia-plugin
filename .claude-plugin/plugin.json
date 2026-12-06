@@ -1,6 +1,6 @@
 {
   "name": "sdd-ia",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Spec-Driven Development con agentes de IA (estándar STD-00): 8 fases, 7 documentos, IDs trazables, Change Requests, bitácora y auditoría de trazabilidad.",
   "author": {
     "name": "Omar Francisco Velazquez Juarez",
