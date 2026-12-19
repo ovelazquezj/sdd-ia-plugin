@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "Si usas o adaptas este plugin, cítalo así. / If you use or adapt this plugin, please cite it as below."
+type: software
 title: "sdd-ia: Spec-Driven Development con agentes de IA, plugin para Claude Code"
 abstract: >-
   Plugin para Claude Code que empaqueta el estándar STD-00 del Taller SDD con IA: 8 fases y 7 documentos, IDs trazables,
@@ -10,8 +11,8 @@ authors:
     given-names: "Omar Francisco"
     orcid: "https://orcid.org/0009-0000-0741-7237"
 repository-code: "https://github.com/ovelazquezj/sdd-ia-plugin"
-date-released: 2026-12-05
-version: "1.0.0"
+date-released: 2026-12-18
+version: "1.0.3"
 license:
   - MIT
   - CC-BY-4.0
