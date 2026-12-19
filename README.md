@@ -1,5 +1,7 @@
 # sdd-ia — Spec-Driven Development con agentes de IA (plugin para Claude Code)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25401954.svg)](https://doi.org/10.5281/zenodo.25401954)
+
 Empaqueta el **estándar STD-00** del [Taller SDD con IA](https://github.com/ovelazquezj/spec-driven-development-ai-workshop)
 para usarlo en cualquier proyecto: el ingeniero **especifica, decide, verifica y deja evidencia auditable**; el agente ejecuta.
 
