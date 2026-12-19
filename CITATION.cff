@@ -13,9 +13,7 @@ authors:
 repository-code: "https://github.com/ovelazquezj/sdd-ia-plugin"
 date-released: 2026-12-18
 version: "1.0.3"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 references:
   - type: software
     title: "Spec-Driven Development (SDD) con IA / AI Spec-Driven Development Workshop"
